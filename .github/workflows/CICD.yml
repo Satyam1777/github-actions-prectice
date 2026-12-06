@@ -26,6 +26,6 @@ jobs :
     runs-on: ubuntu-latest
     steps:
       - name: Deploying the code
-        run: enco "Deployed the code"
+        run: echo "Deployed the code"
           
 
