@@ -7,6 +7,6 @@ jobs:
       - name: Setup to docker
         uses : docker/login-action@v4
         with:
-          username: ${{vars.DOCKERHUB_USERNAME}}
-          password: $((secrets.DOCKERHUB_TOEKN}}
+          username: ${{vars.satyaa1777}}
+          password: $((secrets.}}
     
