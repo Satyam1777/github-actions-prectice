@@ -1,0 +1,24 @@
+# Workflow [no indentation required for making the workflow name]
+  #Should have name 
+name : Hello
+
+# on tells when the workflow should  run (Give indentation)
+on:
+ workflow_dispatch: 
+# job
+# Should be incide the workflow
+# job tells what the workflow should do 
+# there can be one or more jobs so that we write jobs
+# job is an odject so it needs identation 
+jobs: 
+  say-hello:
+    # Creates an epthermal container with ubuntu running 
+    runs-on : ubuntu-latest
+    # that epermanl container will have steps to execute , hence name those steps and use run: run has the command
+    steps:
+      - name : Say Hello to new everyone
+        run: echo "Hello Dosto"
+# Steps 
+ # Should be incide the job 
+# Actions 
+ # Should be incide the Steps
