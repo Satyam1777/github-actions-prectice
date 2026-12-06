@@ -22,10 +22,10 @@ jobs :
       - name : Test the code
         run: echo "Testing the code"
   deploy:
-      needs: [build,test]
-      runs-on: ubuntu-latest
-      steps:
-        - name: Deploying the code
-          run: enco "Deployed the code"
+    needs: [build,test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying the code
+        run: enco "Deployed the code"
           
 
